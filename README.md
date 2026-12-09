@@ -14,7 +14,7 @@ A beginner-friendly Flask app that returns a welcome message on port 5000.
    *Screenshot:* the merged PR on GitHub.
 5. **Build the image:** Run `docker build -t devops-flask-app:1.0 .` and `docker images devops-flask-app`.  
    *Screenshot:* the image listed in the terminal.
-6. **Run and test:** Run `docker run -d --name devops-flask-container -p 5000:5000 devops-flask-app:1.0`; visit `http://localhost:5000` in a browser.  
+6. **Run and test:** Run `docker run -d --name devops-flask-container -p 5000:5000 devops-flask-app:1.0`; visit `http://localhost:5000` and `http://localhost:5000/about` in a browser.  
    *Screenshot:* the welcome message in the browser.
 7. **Manage the container:** Run `docker ps`, `docker logs devops-flask-container`, `docker stop devops-flask-container`, `docker start devops-flask-container`, then `docker rm -f devops-flask-container`.  
    *Screenshot:* container status and logs in the terminal.
@@ -30,4 +30,4 @@ python -m pip install -r requirements.txt
 python app.py
 ```
 
-In another terminal, test with `curl http://localhost:5000`. Docker commands are shown in steps 5–7 above.
+In another terminal, test with `curl http://localhost:5000` and `curl http://localhost:5000/about`. Docker commands are shown in steps 5–7 above.
